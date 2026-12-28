@@ -1,0 +1,5 @@
+# Contributing
+
+Improve observable educational behavior, evidence, accessibility, reliability or maintainability. Do not add unrelated file padding, copied participant material, logos, protected media, personal location collection or live monitoring. Preserve the original synthetic-versus-observed distinction. Any new primary dataset must have verified reuse terms, exact identity/version, data units, provenance, observed versus modeled status and a reproducible validation method. A real observation tool would require separate model and evaluation review.
+
+Keep geometric calculations pure and independent from DOM rendering; native controls should retain accessible labels and keyboard behavior. Add meaningful tests for mathematical boundaries, notebook state changes and actual UI actions. Run npm test, then browser checks with an existing authorized Chrome installation. Document which tests really ran. Use small coherent changes and avoid artificial PRs/issues/commit traffic. No independent release/license action is authorized merely by contributing.
