@@ -1,0 +1,9 @@
+# Security
+
+Sunfold is a local educational model with no account, payments, uploads, analytics, external runtime API requests, real date/location input or backend. Its primary boundaries are the same-origin classroom configuration, native control values, synthetic mathematical model, page-local notebook and CI/hosting workflow.
+
+The loader validates expected fixed IDs and values against explicit model constraints. Invalid data blocks the model with a retry state. User input is restricted to safe predefined activity/band choices and number ranges. Geometry is computed from validated finite values and typed DOM attributes. Notebook results are inserted through textContent; no HTML evaluation or remote submission is used. The CSP limits scripts, styles, images and connections to the same origin and blocks objects, base rewrites and forms. Host response headers are separate; we do not claim a frame-ancestor policy set by the application.
+
+Verification workflows use read-only checkout credentials and pinned actions. A browser QA package is pinned, installation scripts are disabled, runtime has no npm libraries and the hosted browser must already exist. Only the Pages deploy job receives Pages/OIDC permissions. CodeQL analyzes JavaScript and Actions; a clean hosted result must be verified before claiming it. The example release workflow is inactive documentation and requires separate approval. No package publication is included.
+
+For safety or security vulnerabilities, use private repository reporting if enabled. Otherwise request a private contact route without publishing exploit details, private information or credentials in an issue. Include an affected revision, narrow reproduction and observed impact. The model is not intended as a safety, scientific forecasting, agricultural or legal decision tool.
