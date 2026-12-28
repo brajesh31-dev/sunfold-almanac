@@ -1,0 +1,11 @@
+name: Workshop issue
+description: Report a reproducible interaction or accessibility problem
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include model settings, browser/viewport and expected/actual behavior. Do not include private data.
+    validations:
+      required: true
