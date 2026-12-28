@@ -1,0 +1,5 @@
+# Support
+
+Serve site/ on an HTTP origin as described in README; a file URI may not load modules/data. An explicit retry state indicates the classroom configuration could not be loaded. Verify the relative data/bands.json file is available and unmodified. If your notebook filter shows no entries, choose All scenarios. The maximum is six scenarios and exact duplicate settings are rejected. A start near the end of the model day limits the duration so the window cannot cross it. One-step undo restores the immediately preceding notebook; the page does not persist data between reloads.
+
+For a discrepancy, include model day, abstract band, local solar hour and expected geometric value, and identify the equation or source on which that expectation is based. Do not compare actual civil sunrise with the geometric model without accounting for its limits. For a usability or accessibility issue, provide browser, viewport, selected control and exact reproduction. No real-world field schedule, vegetation prediction, legal certification or scientific observation service is provided.
