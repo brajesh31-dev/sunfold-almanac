@@ -1,0 +1,11 @@
+name: Model or source concern
+description: Report a mathematical boundary or documented source discrepancy
+title: "[Model]: "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Specify the model day, abstract band, units, equation/reference and observed versus expected value. Do not supply actual personal locations or schedules.
+    validations:
+      required: true
